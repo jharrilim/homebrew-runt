@@ -6,6 +6,7 @@ AARCH64_SHA = '93702410c7429c2aa49d5716c03370b186b8495e1125bec5903b1a6516b12fea'
 class Runt < Formula
   desc "runt - a simple polyglot task runner"
   homepage "https://github.com/jharrilim/runt"
+  license "MIT"
   version VERSION
 
   on_macos do
